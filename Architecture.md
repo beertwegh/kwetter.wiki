@@ -1,0 +1,1 @@
+Hier zal de architectuur van Kwetter beschreven worden

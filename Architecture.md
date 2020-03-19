@@ -4,3 +4,4 @@ Hier zal de architectuur van Kwetter beschreven worden. De architectuur zal besc
 
 Hierboven is het C1 model uitgewerkt. Er kunnen drie verschillende actoren worden onderscheiden, die verschillende rechten hebben. Deze actoren hebben allemaal toegang tot de kwetter portal. Deze portal maakt gebruik van het Kwetter backend systeem, waar de data uit zal komen.
 
+![C2 model](https://imgur.com/Qh6SwjB.jp)

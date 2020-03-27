@@ -8,4 +8,4 @@ Hierboven is het C1 model uitgewerkt. Er kunnen drie verschillende actoren worde
 
 Het deployment diagram ofwel het C2 model. De user portal communiceert met verschillende services, die elk hun eigen verantwoordelijkheid hebben. 
 
-![C3 model](https://imgur.com/FqADNfT.jpg)
+![C3 model](https://imgur.com/YON0zjO.jpg)
